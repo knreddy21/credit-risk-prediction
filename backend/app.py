@@ -2,6 +2,7 @@ import json, sqlite3, traceback
 import numpy as np
 import pandas as pd
 import joblib
+import os
 from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 from config import DATA_PATH, MODEL_DIR, REPORT_DIR, DB_DIR, TARGET
@@ -145,5 +146,5 @@ def paper():
 def not_found(_): return jsonify({"error":"API endpoint not found."}),404
 
 if __name__ == "__main__":
-    print("Credit Risk Prediction API: http://127.0.0.1:5000")
-    app.run(host="127.0.0.1",port=5000,debug=True)
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port, debug=False)
