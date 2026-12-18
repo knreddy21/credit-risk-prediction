@@ -1,0 +1,7 @@
+Model,Training Accuracy (%),Testing Accuracy (%),Precision (%),Recall (%),F1 Score (%),ROC AUC,Training Time (seconds)
+Logistic Regression,86.691,87.134,91.001,52.524,66.605,0.8556,1.81
+Random Forest,100.0,100.0,100.0,100.0,100.0,1.0,1.35
+XGBoost,99.996,99.982,99.927,100.0,99.963,1.0,0.72
+Gradient Boosting,100.0,100.0,100.0,100.0,100.0,1.0,5.22
+SVM,86.856,87.187,92.318,51.865,66.417,0.8576,1.22
+KNN,94.496,91.548,86.52,77.469,81.745,0.9545,1.88

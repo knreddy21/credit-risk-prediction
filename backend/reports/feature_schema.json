@@ -1,0 +1,172 @@
+{
+  "numeric": [
+    "year",
+    "loan_amount",
+    "rate_of_interest",
+    "Interest_rate_spread",
+    "Upfront_charges",
+    "term",
+    "property_value",
+    "income",
+    "Credit_Score",
+    "LTV",
+    "dtir1"
+  ],
+  "categorical": [
+    "loan_limit",
+    "Gender",
+    "approv_in_adv",
+    "loan_type",
+    "loan_purpose",
+    "Credit_Worthiness",
+    "open_credit",
+    "business_or_commercial",
+    "Neg_ammortization",
+    "interest_only",
+    "lump_sum_payment",
+    "construction_type",
+    "occupancy_type",
+    "Secured_by",
+    "total_units",
+    "credit_type",
+    "co-applicant_credit_type",
+    "age",
+    "submission_of_application",
+    "Region",
+    "Security_Type"
+  ],
+  "options": {
+    "loan_limit": [
+      "cf",
+      "ncf"
+    ],
+    "Gender": [
+      "Male",
+      "Joint",
+      "Sex Not Available",
+      "Female"
+    ],
+    "approv_in_adv": [
+      "nopre",
+      "pre"
+    ],
+    "loan_type": [
+      "type1",
+      "type2",
+      "type3"
+    ],
+    "loan_purpose": [
+      "p3",
+      "p4",
+      "p1",
+      "p2"
+    ],
+    "Credit_Worthiness": [
+      "l1",
+      "l2"
+    ],
+    "open_credit": [
+      "nopc",
+      "opc"
+    ],
+    "business_or_commercial": [
+      "nob/c",
+      "b/c"
+    ],
+    "Neg_ammortization": [
+      "not_neg",
+      "neg_amm"
+    ],
+    "interest_only": [
+      "not_int",
+      "int_only"
+    ],
+    "lump_sum_payment": [
+      "not_lpsm",
+      "lpsm"
+    ],
+    "construction_type": [
+      "sb"
+    ],
+    "occupancy_type": [
+      "pr",
+      "ir",
+      "sr"
+    ],
+    "Secured_by": [
+      "home"
+    ],
+    "total_units": [
+      "1U",
+      "2U",
+      "3U",
+      "4U"
+    ],
+    "credit_type": [
+      "CIB",
+      "CRIF",
+      "EXP",
+      "EQUI"
+    ],
+    "co-applicant_credit_type": [
+      "CIB",
+      "EXP"
+    ],
+    "age": [
+      "45-54",
+      "35-44",
+      "55-64",
+      "65-74",
+      "25-34",
+      ">74",
+      "<25"
+    ],
+    "submission_of_application": [
+      "to_inst",
+      "not_inst"
+    ],
+    "Region": [
+      "North",
+      "south",
+      "central",
+      "North-East"
+    ],
+    "Security_Type": [
+      "direct"
+    ]
+  },
+  "defaults": {
+    "year": 2019.0,
+    "loan_limit": "cf",
+    "Gender": "Male",
+    "approv_in_adv": "nopre",
+    "loan_type": "type1",
+    "loan_purpose": "p3",
+    "Credit_Worthiness": "l1",
+    "open_credit": "nopc",
+    "business_or_commercial": "nob/c",
+    "loan_amount": 296500.0,
+    "rate_of_interest": 3.99,
+    "Interest_rate_spread": 0.38985000000000003,
+    "Upfront_charges": 2622.5,
+    "term": 360.0,
+    "Neg_ammortization": "not_neg",
+    "interest_only": "not_int",
+    "lump_sum_payment": "not_lpsm",
+    "property_value": 418000.0,
+    "construction_type": "sb",
+    "occupancy_type": "pr",
+    "Secured_by": "home",
+    "total_units": "1U",
+    "income": 5760.0,
+    "credit_type": "CIB",
+    "Credit_Score": 700.0,
+    "co-applicant_credit_type": "CIB",
+    "age": "45-54",
+    "submission_of_application": "to_inst",
+    "LTV": 75.24038462,
+    "Region": "North",
+    "Security_Type": "direct",
+    "dtir1": 39.0
+  }
+}

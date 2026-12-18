@@ -1,0 +1,214 @@
+{
+  "dataset": {
+    "filename": "Loan_Default.csv",
+    "records": 27979,
+    "columns": 34,
+    "input_features": 32,
+    "target": "Status",
+    "class_counts": {
+      "0": 21143,
+      "1": 6836
+    },
+    "training_records": 22383,
+    "testing_records": 5596,
+    "train_test_split": "80% / 20% stratified",
+    "random_state": 42,
+    "numeric_features": [
+      "year",
+      "loan_amount",
+      "rate_of_interest",
+      "Interest_rate_spread",
+      "Upfront_charges",
+      "term",
+      "property_value",
+      "income",
+      "Credit_Score",
+      "LTV",
+      "dtir1"
+    ],
+    "categorical_features": [
+      "loan_limit",
+      "Gender",
+      "approv_in_adv",
+      "loan_type",
+      "loan_purpose",
+      "Credit_Worthiness",
+      "open_credit",
+      "business_or_commercial",
+      "Neg_ammortization",
+      "interest_only",
+      "lump_sum_payment",
+      "construction_type",
+      "occupancy_type",
+      "Secured_by",
+      "total_units",
+      "credit_type",
+      "co-applicant_credit_type",
+      "age",
+      "submission_of_application",
+      "Region",
+      "Security_Type"
+    ],
+    "feature_columns": [
+      "year",
+      "loan_limit",
+      "Gender",
+      "approv_in_adv",
+      "loan_type",
+      "loan_purpose",
+      "Credit_Worthiness",
+      "open_credit",
+      "business_or_commercial",
+      "loan_amount",
+      "rate_of_interest",
+      "Interest_rate_spread",
+      "Upfront_charges",
+      "term",
+      "Neg_ammortization",
+      "interest_only",
+      "lump_sum_payment",
+      "property_value",
+      "construction_type",
+      "occupancy_type",
+      "Secured_by",
+      "total_units",
+      "income",
+      "credit_type",
+      "Credit_Score",
+      "co-applicant_credit_type",
+      "age",
+      "submission_of_application",
+      "LTV",
+      "Region",
+      "Security_Type",
+      "dtir1"
+    ]
+  },
+  "models": {
+    "Logistic Regression": {
+      "training_accuracy": 0.866907921190189,
+      "testing_accuracy": 0.8713366690493209,
+      "precision": 0.9100126742712294,
+      "recall": 0.5252377468910022,
+      "f1_score": 0.6660482374768089,
+      "roc_auc": 0.8556383337747184,
+      "accuracy_gap": -0.004428747859131943,
+      "confusion_matrix": [
+        [
+          4158,
+          71
+        ],
+        [
+          649,
+          718
+        ]
+      ],
+      "training_seconds": 0.77
+    },
+    "Random Forest": {
+      "training_accuracy": 1.0,
+      "testing_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "accuracy_gap": 0.0,
+      "confusion_matrix": [
+        [
+          4229,
+          0
+        ],
+        [
+          0,
+          1367
+        ]
+      ],
+      "training_seconds": 2.04
+    },
+    "XGBoost": {
+      "training_accuracy": 0.9999553232363848,
+      "testing_accuracy": 0.9998213009292352,
+      "precision": 0.9992690058479532,
+      "recall": 1.0,
+      "f1_score": 0.9996343692870201,
+      "roc_auc": 1.0,
+      "accuracy_gap": 0.00013402230714965047,
+      "confusion_matrix": [
+        [
+          4228,
+          1
+        ],
+        [
+          0,
+          1367
+        ]
+      ],
+      "training_seconds": 1.35
+    },
+    "Gradient Boosting": {
+      "training_accuracy": 1.0,
+      "testing_accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0,
+      "accuracy_gap": 0.0,
+      "confusion_matrix": [
+        [
+          4229,
+          0
+        ],
+        [
+          0,
+          1367
+        ]
+      ],
+      "training_seconds": 5.19
+    },
+    "SVM": {
+      "training_accuracy": 0.868560961443953,
+      "testing_accuracy": 0.8718727662616155,
+      "precision": 0.9231770833333334,
+      "recall": 0.5186539868324799,
+      "f1_score": 0.6641686182669789,
+      "roc_auc": 0.8576461029610055,
+      "accuracy_gap": -0.003311804817662467,
+      "confusion_matrix": [
+        [
+          4170,
+          59
+        ],
+        [
+          658,
+          709
+        ]
+      ],
+      "training_seconds": 1.26
+    },
+    "KNN": {
+      "training_accuracy": 0.9449582272260197,
+      "testing_accuracy": 0.9154753395282345,
+      "precision": 0.8651960784313726,
+      "recall": 0.7746891002194587,
+      "f1_score": 0.8174450019297569,
+      "roc_auc": 0.9544547584233503,
+      "accuracy_gap": 0.029482887697785287,
+      "confusion_matrix": [
+        [
+          4064,
+          165
+        ],
+        [
+          308,
+          1059
+        ]
+      ],
+      "training_seconds": 5.36
+    }
+  },
+  "label_map": {
+    "0": "Non-default",
+    "1": "Default"
+  },
+  "trained_at": "2026-12-18 09:37:13"
+}
